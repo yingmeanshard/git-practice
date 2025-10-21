@@ -1,2 +1,6 @@
 Hello Git
+HEAD
 This is a conflicting change.
+This is my first Git practice.
+Conflict happens here!
+conflict-branch
